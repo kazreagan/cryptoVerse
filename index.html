@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="bluehorizon solutions">
+    <title>CryptoVerse NFT Auction | Exclusive Digital Collectibles</title>
+    <!-- Bootstrap CSS -->
+    <link href="css/bootstrap-5.3.7-dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="css/fontawesome/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="dark-mode">
+    <!-- Sticky Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span class="logo-text">CRYPTO<span class="highlight" style="color: blueviolet;">VERSE</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#how-it-works">Process</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#roadmap">Roadmap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                   <a href="#register" class="btn btn-primary register-btn"><i class="fa-solid fa-user-plus"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title"><span class="highlight">NFT</span> AUCTION EVENT</h1>
+                    <h2 class="hero-subtitle">Discover Rare Digital Collectibles</h2>
+                    <p class="hero-text">Join us for an exclusive online auction featuring the most sought-after NFTs from renowned digital artists worldwide.</p>
+                    
+                    <div class="event-details">
+                        <div class="event-detail">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>October 20-30, 2025</span>
+                        </div>
+                        <div class="event-detail">
+                            <i class="fas fa-globe"></i>
+                            <span>Virtual Event</span>
+                        </div>
+                    </div>
+                    
+                    <div class="countdown-container">
+                        <div class="countdown-item">
+                            <span id="days">00</span>
+                            <span class="countdown-label">Days</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="hours">00</span>
+                            <span class="countdown-label">Hours</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="minutes">00</span>
+                            <span class="countdown-label">Minutes</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="seconds">00</span>
+                            <span class="countdown-label">Seconds</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#gallery" class="btn btn-primary btn-lg join-btn">Join the Auction</a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <div class="hero-image-inner">
+                            <img src="assets/nft_collection.jpeg" alt="Featured NFT Collection" class="img-fluid">
+                            <div class="glow-effect"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Featured NFT Gallery -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured <span class="highlight">NFTs</span></h2>
+                <p>Explore our exclusive collection of premium digital art pieces available for auction</p>
+            </div>
+            
+            <div class="row nft-gallery">
+                <div class="col-md-6 col-lg-4">
+                    <div class="nft-card">
+                        <div class="nft-image">
+                            <img src="assets/NFTs/cosmic.jpeg" alt="Cosmic Dreamscape" class="img-fluid">
+                            <div class="auction-ends">
+                                Ends in: <span class="auction-timer" data-end="2025-12-30T15:00:00">12h 30m 15s</span>
+                            </div>
+                        </div>
+                        <div class="nft-info">
+                            <h3>Cosmic Dreamscape</h3>
+                            <p class="artist">by DigitalMaster</p>
+                            <div class="bid-info">
+                                <div class="current-bid">
+                                    <span class="label">Current Bid</span>
+                                    <span class="value">2.45 ETH</span>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline-primary place-bid-btn">Place Bid</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="nft-card">
+                        <div class="nft-image">
+                            <img src="assets/NFTs/neon.jpeg" alt="Neon Genesis" class="img-fluid">
+                            <div class="auction-ends">
+                                Ends in: <span class="auction-timer" data-end="2025-12-28T18:30:00">06h 15m 42s</span>
+                            </div>
+                        </div>
+                        <div class="nft-info">
+                            <h3>Neon Genesis</h3>
+                            <p class="artist">by CryptoArtist</p>
+                            <div class="bid-info">
+                                <div class="current-bid">
+                                    <span class="label">Current Bid</span>
+                                    <span class="value">3.78 ETH</span>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline-primary place-bid-btn">Place Bid</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="nft-card">
+                        <div class="nft-image">
+                            <img src="assets/NFTs/utopia.jpeg" alt="Digital Utopia" class="img-fluid">
+                            <div class="auction-ends">
+                                Ends in: <span class="auction-timer" data-end="2025-12-30T12:00:00">36h 45m 10s</span>
+                            </div>
+                        </div>
+                        <div class="nft-info">
+                            <h3>Digital Utopia</h3>
+                            <p class="artist">by BlockchainVisionary</p>
+                            <div class="bid-info">
+                                <div class="current-bid">
+                                    <span class="label">Current Bid</span>
+                                    <span class="value">5.12 ETH</span>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline-primary place-bid-btn">Place Bid</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="nft-card">
+                        <div class="nft-image">
+                            <img src="assets/NFTs/quantum.jpeg" alt="Quantum Realm" class="img-fluid">
+                            <div class="auction-ends">
+                                Ends in: <span class="auction-timer" data-end="2025-12-28T23:59:59">11h 25m 30s</span>
+                            </div>
+                        </div>
+                        <div class="nft-info">
+                            <h3>Quantum Realm</h3>
+                            <p class="artist">by NFTLegend</p>
+                            <div class="bid-info">
+                                <div class="current-bid">
+                                    <span class="label">Current Bid</span>
+                                    <span class="value">1.87 ETH</span>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline-primary place-bid-btn">Place Bid</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="nft-card">
+                        <div class="nft-image">
+                            <img src="assets/NFTs/horizon.jpeg" alt="Virtual Horizon" class="img-fluid">
+                            <div class="auction-ends">
+                                Ends in: <span class="auction-timer" data-end="2025-12-29T20:15:00">18h 10m 25s</span>
+                            </div>
+                        </div>
+                        <div class="nft-info">
+                            <h3>Virtual Horizon</h3>
+                            <p class="artist">by PixelGenius</p>
+                            <div class="bid-info">
+                                <div class="current-bid">
+                                    <span class="label">Current Bid</span>
+                                    <span class="value">4.33 ETH</span>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline-primary place-bid-btn">Place Bid</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="nft-card">
+                        <div class="nft-image">
+                            <img src="assets/NFTs/ethereal.jpeg" alt="Ethereal Dimensions" class="img-fluid">
+                            <div class="auction-ends">
+                                Ends in: <span class="auction-timer" data-end="2025-11-30T09:30:00">33h 15m 05s</span>
+                            </div>
+                        </div>
+                        <div class="nft-info">
+                            <h3>Ethereal Dimensions</h3>
+                            <p class="artist">by CryptoArtisan</p>
+                            <div class="bid-info">
+                                <div class="current-bid">
+                                    <span class="label">Current Bid</span>
+                                    <span class="value">6.75 ETH</span>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline-primary place-bid-btn">Place Bid</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-primary view-all-btn">View All NFTs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It <span class="highlight">Works</span></h2>
+                <p>Join our NFT auction in just a few simple steps</p>
+            </div>
+            
+            <div class="row steps-container">
+                <div class="col-md-6 col-lg-3">
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fas fa-user-plus"></i>
+                            <div class="step-number">1</div>
+                        </div>
+                        <h3>Register</h3>
+                        <p>Create an account and connect your digital wallet to participate in the auction.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fas fa-search"></i>
+                            <div class="step-number">2</div>
+                        </div>
+                        <h3>Browse</h3>
+                        <p>Explore our exclusive NFT collection and find your favorite digital masterpieces.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fas fa-gavel"></i>
+                            <div class="step-number">3</div>
+                        </div>
+                        <h3>Bid</h3>
+                        <p>Place your bids on your desired NFTs and compete with other collectors.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fas fa-trophy"></i>
+                            <div class="step-number">4</div>
+                        </div>
+                        <h3>Collect</h3>
+                        <p>If your bid wins, the NFT will be automatically transferred to your wallet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section id="roadmap" class="roadmap-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Event <span class="highlight">Roadmap</span></h2>
+                <p>Key milestones for our NFT auction event</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">September 15, 2025</div>
+                        <h3>Registration Opens</h3>
+                        <p>Early registration begins for collectors and artists. Connect your wallet and set up your profile.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">September 20, 2025</div>
+                        <h3>NFT Preview</h3>
+                        <p>Preview the exclusive NFT collection before the auction begins. Get a sneak peek at the digital masterpieces.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot active"></div>
+                    <div class="timeline-content active">
+                        <div class="timeline-date">September 28, 2025</div>
+                        <h3>Auction Launch</h3>
+                        <p>The main event begins! Start placing your bids on your favorite NFTs and participate in our virtual opening ceremony.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">September, 2025</div>
+                        <h3>Artist Showcase</h3>
+                        <p>Special live sessions with featured artists discussing their creative process and inspiration.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">September 30, 2025</div>
+                        <h3>Final Bidding</h3>
+                        <p>Last chance to place bids! The auction closes and winners are announced during our live closing ceremony.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">October 2, 2025</div>
+                        <h3>NFT Distribution</h3>
+                        <p>All purchased NFTs are transferred to the winners' wallets. Enjoy your new digital collectibles!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Collectors <span class="highlight">Say</span></h2>
+                <p>Feedback from past auction participants</p>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The CryptoVerse auction was a game-changer for my collection. The seamless bidding process and exceptional curation made it an unforgettable experience."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="assets/testimonials/person_1.jpg" alt="Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Alex Morgan</h4>
+                                <p>NFT Collector</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"As an artist, showcasing my work on CryptoVerse opened doors to a global audience. The platform's professional approach and attention to detail are unmatched."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="assets/testimonials/pink-person.jpg" alt="Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Sophia Chen</h4>
+                                <p>Digital Artist</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The virtual event experience was immersive and exciting. The countdown timers added an element of thrill, and I ended up winning my dream NFT!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="assets/testimonials/person-3.jpg" alt="Avatar" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Marcus Johnson</h4>
+                                <p>Crypto Enthusiast</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-controls">
+                    <button class="testimonial-control prev" aria-label="Previous testimonial">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="testimonial-indicators">
+                        <span class="indicator active"></span>
+                        <span class="indicator"></span>
+                        <span class="indicator"></span>
+                    </div>
+                    <button class="testimonial-control next" aria-label="Next testimonial">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked <span class="highlight">Questions</span></h2>
+                <p>Everything you need to know about our NFT auction</p>
+            </div>
+            
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            What do I need to participate in the auction?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            To participate, you'll need a digital wallet (like MetaMask) that supports Ethereum, enough ETH to cover your bids and gas fees, and a registered account on our platform. Registration is free and takes just a few minutes.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            How does the bidding process work?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Bidding is straightforward - simply click on an NFT you're interested in, enter your bid amount (which must be higher than the current bid by at least 5%), and confirm. You'll receive notifications if you're outbid. The highest bidder when the auction timer ends wins the NFT.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            What happens after I win an auction?
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            When you win an auction, the NFT is automatically transferred to your connected wallet within 24 hours. You'll receive a confirmation email with transaction details and a certificate of authenticity. The payment is processed immediately upon winning.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFour">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            Are there any fees involved?
+                        </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            There is a 2.5% platform fee for successful bids, which helps us maintain and improve the auction platform. Additionally, standard Ethereum gas fees apply for transactions. There are no fees for registration or placing bids that don't win.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFive">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                            Can I resell the NFTs I purchase?
+                        </button>
+                    </h2>
+                    <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Yes, once you own an NFT, it's yours to keep, display, or resell as you wish. All NFTs in our auction support creator royalties, which means original artists receive a percentage of future sales, typically between 5-10%.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="contact-info">
+                        <div class="section-header text-start">
+                            <h2>Get in <span class="highlight">Touch</span></h2>
+                            <p>Have questions? We're here to help!</p>
+                        </div>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="text">
+                                    <h4>Email</h4>
+                                    <p>support@cryptoverse-auction.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="text">
+                                    <h4>Phone</h4>
+                                    <p>+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="icon">
+                                    <i class="fas fa-comments"></i>
+                                </div>
+                                <div class="text">
+                                    <h4>Live Chat</h4>
+                                    <p>Available 24/7 on our platform</p>
+                                </div>
+                            </div>
+                            
+                            <div class="social-links">
+                                <a href="#" class="social-link" aria-label="Twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="social-link" aria-label="Discord">
+                                    <i class="fab fa-discord"></i>
+                                </a>
+                                <a href="#" class="social-link" aria-label="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="social-link" aria-label="Telegram">
+                                    <i class="fab fa-telegram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="contact-form-container">
+                        <form id="contactForm" class="contact-form">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" class="form-control" id="name" placeholder="Your name" required>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" placeholder="Your email" required>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" class="form-control" id="subject" placeholder="Subject">
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="5" placeholder="Your message" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Register Modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="registerModalLabel">Register for the Auction</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="registerForm">
+                        <div class="mb-3">
+                            <label for="registerName" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="registerName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="registerEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerPassword" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="registerPassword" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="walletAddress" class="form-label">Wallet Address (Optional)</label>
+                            <input type="text" class="form-control" id="walletAddress">
+                            <div class="form-text">You can connect your wallet later if you prefer.</div>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="termsCheck" required>
+                            <label class="form-check-label" for="termsCheck">I agree to the Terms and Conditions</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Create Account</button>
+                    </form>
+                    
+                    <div class="mt-3 text-center">
+                        <p>Or register with</p>
+                        <div class="social-register">
+                            <button class="btn btn-outline-secondary me-2">
+                                <i class="fab fa-google"></i> Google
+                            </button>
+                            <button class="btn btn-outline-secondary">
+                                <i class="fab fa-facebook-f"></i> Facebook
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Help Center Modal -->
+    <div class="modal fade" id="helpCenterModal" tabindex="-1" aria-labelledby="helpCenterModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="helpCenterModalLabel">Help Center</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h6>Frequently Asked Questions</h6>
+                    <ul>
+                        <li><strong>How do I register?</strong> Click the register button at the top right and fill out the form.</li>
+                        <li><strong>How do I place a bid?</strong> Browse the gallery, select an NFT, and click "Place Bid".</li>
+                        <li><strong>How do I contact support?</strong> Use the contact section at the bottom of the page or email support@cryptoverse-auction.com.</li>
+                        <li><strong>Where can I find the Terms of Service and Privacy Policy?</strong> Links are available in the footer under "Resources".</li>
+                    </ul>
+                    <hr>
+                    <h6>Still need help?</h6>
+                    <p>Email us at <a href="mailto:support@cryptoverse-auction.com">support@cryptoverse-auction.com</a> or use the live chat on our platform.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-container">
+        <div class="container">
+            <div class="row footer-top">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">
+                            <span class="logo-text">CRYPTO<span class="highlight">VERSE</span></span>
+                        </a>
+                        <p class="footer-description">
+                            CryptoVerse is the premier destination for exclusive NFT auctions, connecting artists and collectors in the digital art space.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 col-lg-2">
+                    <div class="footer-links">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                            <li><a href="#how-it-works">Process</a></li>
+                            <li><a href="#roadmap">Roadmap</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 col-lg-2">
+                    <div class="footer-links">
+                        <h3>Resources</h3>
+                        <ul>
+                            <li><a href="terms.html">Terms of Service</a></li>
+                            <li><a href="privacy.html">Privacy Policy</a></li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 col-lg-4">
+                    <div class="newsletter">
+                        <h3>Stay Updated</h3>
+                        <p>Subscribe to our newsletter for the latest auction news</p>
+                        <form class="newsletter-form">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Your email" required>
+                                <button class="btn btn-primary" type="submit">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-middle">
+                <div class="partners">
+                    <h3>Our Partners</h3>
+                    <div class="partner-logos">
+                        <img src="assets/partners/partner1.png" alt="Partner 1" class="partner-logo">
+                        <img src="assets/partners/partner2.jpeg" alt="Partner 2" class="partner-logo">
+                        <img src="assets/partners/partner3.png" alt="Partner 3" class="partner-logo">
+                        <img src="assets/partners/partner4.jpeg" alt="Partner 4" class="partner-logo">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2025 CryptoVerse NFT Auction. All rights reserved.</p>
+                    <p>Built with <i class="fas fa-heart" style="color: red;"></i> By BlueHorizon Solutions.</p>
+                </div>
+                <div class="payment-methods">
+                    <i class="fab fa-ethereum"></i>
+                    <i class="fab fa-bitcoin"></i>
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="js/bootstrap-5.3.7-dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/scripts.js"></script>
+</body>
+</html>
